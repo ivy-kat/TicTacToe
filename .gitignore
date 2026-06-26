@@ -1,0 +1,12 @@
+# 仮想環境
+websok/
+
+# Python キャッシュ
+__pycache__/
+*.py[cod]
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
